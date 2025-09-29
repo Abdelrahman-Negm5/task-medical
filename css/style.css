@@ -1,0 +1,253 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* start header home section  */
+
+.header-home{
+    height: 640px;
+    background-image: url(../img/photo_2025-07-28_21-58-48.jpg);
+    background-size: cover;
+}
+
+.nav-home{
+    padding: 16px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; 
+    margin-bottom: 250px;
+}
+.nav-madrasity a img{
+   width: 50px;
+   height: 50px;
+}
+
+.nav-home-content a{
+    text-decoration: none;
+    color: white;
+    margin-right: 30px;
+    letter-spacing: 1px;
+}
+
+.nav-logout a{
+    text-decoration: none;
+    font-family: monospace;
+    letter-spacing: 1px;
+    color: white;
+    background-color: #e78369;
+    padding: 10px;
+}
+
+.text-home{
+    width: 240px;
+    margin-left: 400px;
+    padding: 15px 20px 20px 15px;
+    background-color:#69a893;
+    border-radius: 10%;
+
+
+}
+
+.text-home h2{
+    width: 80%;
+    line-height: 50px;
+    font-family: monospace;
+    letter-spacing: 1px;
+}
+
+
+/* end header home section  */
+
+/* start main section home  */
+
+.school-main-home{
+    text-align: center;
+}
+
+.school-main-home h3{
+    font-size: 20px;
+    color: #768482;
+    font-family: cursive;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.school-main-home hr{
+   height: 3px;
+    width: 140px;
+    background-color: #d18e49;
+    margin: auto;
+}
+
+.main-home-content{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    justify-content: space-evenly;
+}
+
+.main-home-content img{
+    width: 200px;
+    
+}
+
+.main-home-content h4{
+    font-size: 15px;
+    font-family: monospace;
+    letter-spacing: 1px;
+    color: #97b8b5;
+    margin-left: 50px;
+}
+
+.main-home-content p{
+    margin-left: 50px;
+    width: 400px;
+    font-size: 15px;
+    line-height: 1.5;
+    font-family: math;
+}
+
+
+/* end main section home  */
+
+/* start about home section  */
+
+.services-section {
+    background: 
+    linear-gradient(to right, rgba(96, 163, 160, 0.7)) , url(../img/photo_2025-07-28_21-58-50\ \(2\).jpg) ;
+  padding: 60px 0px;
+  width: 100%;
+  margin-top: 60px;
+  height: auto;
+  background-size: cover ;
+  background-position: center ;
+  background-repeat: no-repeat ;
+}
+
+.services-title h2 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;  
+  justify-content: center;
+   gap: 30px; 
+   max-width: 1200px; 
+   margin: 0 auto; 
+}
+
+.service-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+}
+
+.service-card img {
+  width: 100%;
+  height: auto; 
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+
+/* end about home section  */
+
+/* start Dr Ali omar section  */
+
+.dr-ali-omar{
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.dr-ali-omar-content{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.dr-ali-omar-content img{
+  width: 200px;
+  height: auto;
+}
+
+/* end Dr Ali omar section  */
+
+/* start footer home section  */
+
+.footer-home{
+  background-color: #0f7b64;
+   border-top-left-radius: 100px; 
+   border-top-right-radius: 100px; 
+   padding: 40px 20px;
+}
+
+.footer-container{
+display: flex;
+justify-content: space-evenly;
+}
+
+.footer-madrasity{
+  text-align: center;
+}
+
+.footer-madrasity h3{
+  color: #d4ebea;
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-family: monospace;
+  initial-letter: 1px;
+}
+
+.footer-madrasity p{
+  font-size: 10px;
+  font-family: monospace;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  color: #83ccbd;
+}
+
+.footer-columns{
+      /* display: flex; */
+      /* justify-content: center; */
+      /* gap: 50px; */
+      /* margin-top: 30px; */
+}
+.footer-column h2{
+  color: #f3a96c;
+  margin-bottom: 10px;
+}
+
+.footer-column ul{
+  list-style: none;
+
+}
+
+.footer-column ul li{
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #7bbfb4;
+}
+
+
+/* end footer home section  */
